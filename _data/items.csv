@@ -1,0 +1,307 @@
+category,name,japanese,price,power,weight,element,slot,equip
+consumable,Green Apple,あおりんご,5,,,,,
+consumable,Bread,パン,20,,,,,
+consumable,Healing Herb,薬草,10,,,,,
+consumable,Vitamin,げんきだま,50,,,,,
+consumable,MultiVitamin,純げんきだま,300,,,,,
+consumable,Vitamins,連げんきだま,500,,,,,
+consumable,Wisdom Seed,知力の種,500,,,,,
+consumable,Wisdom Fruit,知力の実,1000,,,,,
+consumable,Croc Tear,しずく,5,,,,,
+consumable,Antidote,毒けし,12,,,,,
+consumable,Eye Drops,目薬,20,,,,,
+consumable,THE MOCHI,お供えもち,40,,,,,
+consumable,Panacea,ばんのう薬,100,,,,,
+consumable,Ammonia,気つけ薬,200,,,,,
+consumable,Moon Tears,つきのしずく,1000,,,,,
+consumable,Dynamite,なまずのいかり,200,,,,,
+consumable,Weather Vane,神風だま,200,,,,,
+consumable,Taser,サンダークラッカ,200,,,,,
+consumable,Belladonna,デスおじや,200,,,,,
+consumable,Ginseng,とっこう薬,200,,,,,
+consumable,Firecracker,必殺の炎,500,,,,,
+consumable,Icicle,ひょうがのかけら,500,,,,,
+consumable,Napalm,ドメガ爆弾,800,,,,,
+consumable,Molotov,火薬だま,10,,,,,
+consumable,Life Shard,命のかけら,200,,,,,
+consumable,Magic Shard,魔法のかけら,200,,,,,
+consumable,Power Food,パワーフード,200,,,,,
+consumable,Protein,プロテイン,200,,,,,
+consumable,Swallow Eye,つばめのす,200,,,,,
+consumable,Fish-head,さかなのお頭,200,,,,,
+consumable,Moxa,すごいもぐさ,200,,,,,
+consumable,Hourglass,時の砂,500,,,,,
+consumable,Ivory Dice,リッチマード,500,,,,,
+consumable,Plate,さら,10,,,,,
+consumable,Shaly Seed,シャーリィの実,0,,,,,
+consumable,Vinegar,スーの水,0,,,,,
+consumable,Rusted Medal,さびたメダル,12,,,,,
+consumable,Gems,宝石,400,,,,,
+consumable,Beef Jerky,ほしにく,50,,,,,
+consumable,Cheese,チーズ,10,,,,,
+consumable,Berries,木の実,5,,,,,
+consumable,Mandrake,強化薬草,100,,,,,
+consumable,Clay Vase,土器,2,,,,,
+consumable,Marbles,トンボだま,10,,,,,
+consumable,Moldy Vase,かびくさいつぼ,20,,,,,
+consumable,Dirty Rags,きたないぬのきれ,30,,,,,
+consumable,Tea Cup,かけたちゃわん,40,,,,,
+consumable,Beads,まがたま,60,,,,,
+consumable,Rare Book,古書,80,,,,,
+consumable,Old Painting,ふるぼけたえ,120,,,,,
+consumable,Myria Icon,女神のぞう,160,,,,,
+consumable,Ladon Icon,竜神のぞう,160,,,,,
+consumable,Lithograph,古のせきばん,300,,,,,
+consumable,Dragon Tear,竜のなみだ,600,,,,,
+consumable,Rice Ball,おこげ,2,,,,,
+consumable,Jellyfish,グミフィッシュ,10,,,,,
+consumable,Pirana,ピラニー,50,,,,,
+consumable,Puffer,ペスラ,50,,,,,
+consumable,Trout,ブラウン,80,,,,,
+consumable,RainbowTrout,レインボー,160,,,,,
+consumable,Red Catfish,レッドキャット,300,,,,,
+consumable,Bass,ビッグマウス,100,,,,,
+consumable,MartianSquid,火星ダコ,200,,,,,
+consumable,Black Bass,ヒュージマウス,400,,,,,
+consumable,Barandy,バラムンディ,2000,,,,,
+consumable,Man-o'-War,グミフロート,10,,,,,
+consumable,Flying Fish,トベータ,50,,,,,
+consumable,Blowfish,イシムペスラ,80,,,,,
+consumable,Sea Bream,タイタン,160,,,,,
+consumable,Sea Bass,シーマウス,100,,,,,
+consumable,Black Porgy,チヌーク,400,,,,,
+consumable,Octopus,タコ,300,,,,,
+consumable,Angler,ランタンキャット,400,,,,,
+consumable,Devilfish,ボルデビ,1000,,,,,
+consumable,Spearfish,ホーンドマリーナ,2000,,,,,
+consumable,Whale,勇魚,4000,,,,,
+consumable,Mackerel,シオタ,200,,,,,
+consumable,Part A,パーツA,4000,,,,,
+consumable,Part B,パーツB,4000,,,,,
+consumable,Part C,パーツC,4000,,,,,
+consumable,Part D,パーツD,4000,,,,,
+consumable,Part E,パーツE,4000,,,,,
+consumable,Part F,パーツF,4000,,,,,
+consumable,Part G,パーツG,4000,,,,,
+consumable,Part H,パーツH,4000,,,,,
+consumable,Horseradish,サビ草,0,,,,,
+consumable,Faerie Tiara,フェアリーティア,0,,,,,
+consumable,Skill Ink,スキルインク,100,,,,,
+consumable,Flower Jewel,フラワージュエル,10000,,,,,
+consumable,Rakda Meat,砂ブタのにく,50,,,,,
+consumable,Water Jug,水がめ,5,,,,,
+key,Flier,マニーロのチラシ,,,,,,
+key,Wallet,さいふ,,,,,,
+key,Egg,たまご,,,,,,
+key,Passport,通行手形,,,,,,
+key,Guild Letter,ギルドの手紙,,,,,,
+key,ID Card,IDカード,,,,,,
+key,Guild Badge,ギルドバッチ,,,,,,
+key,System Disk,システムディスク,,,,,,
+key,Memo,めも,,,,,,
+key,Sea Charts,海流の書,,,,,,
+key,Key,かぎ,,,,,,
+key,Card Key A,カードキーA,,,,,,
+key,Card Key B,カードキーB,,,,,,
+key,Old Passport,古い手形,,,,,,
+key,Fountain Pen,まんねんひつ,,,,,,
+weapon,Dagger,ダガー,50,4,1,,Weapon,"Ryu, Teepo, Rei"
+weapon,BallockKnife,ボロックナイフ,100,6,1,,Weapon,"Ryu, Teepo, Rei"
+weapon,Bronze Sword,せいどうの剣,240,8,2,,Weapon,"Ryu, Teepo, Rei"
+weapon,Broad Sword,ブロードソード,600,15,3,,Weapon,"Ryu, Teepo, Rei"
+weapon,Silver Knife,ぎんのナイフ,1400,12,1,Holy,Weapon,"Ryu, Teepo, Rei"
+weapon,Scramasax,スクラマサクス,1200,23,2,,Weapon,"Ryu, Teepo, Rei"
+weapon,Moon Sword,えんげつとう,2000,32,4,,Weapon,"Ryu, Teepo, Rei"
+weapon,Claymore,クレイモア,2500,43,10,,Weapon,"Ryu, Teepo"
+weapon,Flare Sword,フレアソード,3200,38,4,Fire,Weapon,"Ryu, Teepo, Rei"
+weapon,FeatherSword,フェザーソード,5200,48,1,Wind,Weapon,"Ryu, Teepo, Rei"
+weapon,Royal Dagger,キングオブダガー,6200,54,2,,Weapon,"Ryu, Teepo, Rei"
+weapon,Baselard,バゼラード,6500,59,3,,Weapon,"Ryu, Teepo, Rei"
+weapon,Deadly Blade,必殺の剣,7900,55,4,,Weapon,"Ryu, Teepo"
+weapon,Heavy Dagger,ノーザンダガー,7500,67,2,Ice,Weapon,"Ryu, Teepo, Rei"
+weapon,Ascension,アセンシオン,14000,70,4,Holy,Weapon,"Ryu, Teepo"
+weapon,Heat Shotel,ヒートショーテル,9500,76,3,Fire,Weapon,"Ryu, Teepo, Rei"
+weapon,Barbarossa,バルバロッサ,12000,82,10,Lightning,Weapon,"Ryu, Teepo"
+weapon,PiercingEdge,アーマーペイン,14500,91,4,,Weapon,"Ryu, Teepo, Rei"
+weapon,Demonsbane,デモンキラー,15000,99,7,,Weapon,"Ryu, Teepo"
+weapon,DamascusSwd,ダマスカスソード,16000,105,4,,Weapon,"Ryu, Teepo"
+weapon,SeekingSword,ふはいの剣,20000,110,7,,Weapon,"Ryu, Teepo"
+weapon,Dragon Blade,ドラゴンブレイド,65000,130,4,Fire,Weapon,"Ryu, Teepo"
+weapon,Holy Avenger,ティルヴィング,40000,125,4,Holy,Weapon,"Ryu, Teepo, Rei"
+weapon,Royal Sword,こうていの剣,55000,158,8,Lightning,Weapon,"Ryu, Teepo"
+weapon,GooKingSword,グミオウの剣,65000,180,4,,Weapon,"Ryu, Teepo"
+weapon,AshurasSword,あしゅらの剣,3600,50,4,,Weapon,"Ryu, Teepo"
+weapon,HiddenDagger,しこみドス,7000,51,1,,Weapon,"Ryu, Nina, Teepo"
+weapon,Bent Sword,まがった剣,20,2,5,,Weapon,"Ryu, Teepo, Rei"
+weapon,PointedStick,とがったえだ,10,1,1,,Weapon,Nina
+weapon,Oaken Staff,かしのつえ,50,6,1,,Weapon,Nina
+weapon,Mace,メイス,400,12,3,,Weapon,Nina
+weapon,Magician Rod,マジシャンロッド,780,20,2,,Weapon,Nina
+weapon,QuarterStaff,クオータスタッフ,1100,28,4,,Weapon,Nina
+weapon,WindCutter,風きりのつえ,2200,34,3,Wind,Weapon,Nina
+weapon,Ruby Scepter,ルビーセプター,3200,43,3,Fire,Weapon,Nina
+weapon,LacquerStaff,しっこくのつえ,5600,50,3,,Weapon,Nina
+weapon,Beryl Rod,ベリルロッド,7200,61,4,,Weapon,Nina
+weapon,Thunder Rod,ブリッツスタッフ,9500,69,10,Lightning,Weapon,Nina
+weapon,BlessedStaff,めぐみのつえ,11000,73,3,,Weapon,Nina
+weapon,Ouroboros,ウロボロス,22000,80,5,,Weapon,Nina
+weapon,Spear,スピア,750,16,2,,Weapon,Garr
+weapon,Long Spear,ロングスピア,1000,24,3,,Weapon,Garr
+weapon,Halberd,ハルバート,2100,33,4,,Weapon,Garr
+weapon,Rood Spear,じゅうもんじやり,2900,41,4,,Weapon,Garr
+weapon,Flame Spear,フレイムスピア,3800,42,4,Fire,Weapon,Garr
+weapon,Flying Spear,とんぼぎり,5000,50,2,,Weapon,Garr
+weapon,PiercingPike,つらぬきまる,7400,62,4,,Weapon,Garr
+weapon,Gigantess,ギガンテス,8800,78,12,,Weapon,Garr
+weapon,Gale Javelin,ゲイルジャベリン,9100,68,4,Wind,Weapon,Garr
+weapon,Ice Halberd,アイスハルバード,12500,80,6,Ice,Weapon,Garr
+weapon,Aries Spear,びしゃもんのやり,15500,88,4,,Weapon,Garr
+weapon,Gunginir,グングニル,22000,99,10,,Weapon,Garr
+weapon,Dragon Spear,ドラゴンのやり,19000,110,6,,Weapon,Garr
+weapon,Rufad'sSpear,ラムファダスピア,65000,108,2,Holy,Weapon,Garr
+weapon,Claws,ハンドナックル,200,6,1,,Weapon,Peco
+weapon,Rippers,リベットナックル,600,10,1,,Weapon,Peco
+weapon,Spiked Claws,スパイクナックル,1300,18,1,,Weapon,Peco
+weapon,Flame Talons,バーンナックル,3300,25,1,Fire,Weapon,Peco
+weapon,Tiger Claws,バグナク,3800,34,1,,Weapon,Peco
+weapon,Raptor Claws,ラプタークロー,5800,46,1,,Weapon,Peco
+weapon,Rockbreaker,ロックブレイカー,8200,55,1,Earth,Weapon,Peco
+weapon,Brass Claws,ブラスナックル,11000,64,1,,Weapon,Peco
+weapon,Death Claws,ファイナルブロー,14200,73,1,,Weapon,Peco
+weapon,Dragonfang,ドラゴンファング,22000,85,1,,Weapon,Peco
+weapon,ThievesKnife,とうぞくのナイフ,3200,36,1,,Weapon,Rei
+weapon,Katzbalger,カッツバルゲル,9200,61,1,,Weapon,Rei
+weapon,Slicer,スライサー,16000,85,1,,Weapon,Rei
+weapon,Lifestealer,ライフスティール,22000,108,1,,Weapon,Rei
+weapon,Melted Blade,こげたツメ,30,6,1,,Weapon,"Ryu, Teepo, Rei, Peco"
+weapon,Ammo,アサルトシェル,500,58,1,,Weapon,Momo
+weapon,Flame Chrysm,フレイムゴースト,500,50,1,Fire,Weapon,Momo
+weapon,Ice Chrysm,アイスゴースト,500,50,1,Ice,Weapon,Momo
+weapon,ShotgunShell,ショットシェル,2200,78,1,,Weapon,Momo
+weapon,Sleep Shells,ナップ弾,2500,80,1,,Weapon,Momo
+weapon,HE Shells,オレンジシェル,4200,166,1,,Weapon,Momo
+weapon,Flash Shells,せんこう弾,5300,96,1,,Weapon,Momo
+weapon,Homing Bomb,ホーミングボム,7700,78,1,,Weapon,Momo
+weapon,AP Shells,こんごう弾,10000,158,1,,Weapon,Momo
+weapon,Gas Shells,ヘッドブレイカー,13500,118,1,,Weapon,Momo
+weapon,Atomic Bomb,アトミックボム,16000,198,1,,Weapon,Momo
+weapon,Ghostbuster,ゴーストバスター,22000,155,1,Holy,Weapon,Momo
+weapon,Beast Spear,ビーストスピア,20000,150,15,,Weapon,Garr
+armour,Clothing,もめんのふく,50,2,3,,Body,"Ryu, Nina, Garr, Teepo, Rei, Momo"
+armour,LeatherArmor,皮よろい,180,4,4,,Body,"Ryu, Nina, Garr, Teepo, Rei, Momo"
+armour,Waistcloth,皮のこしまき,210,5,3,,Body,Everyone
+armour,Ranger Garb,レンジャースーツ,520,7,4,,Body,"Ryu, Teepo, Rei, Momo"
+armour,LeatherApron,皮のドレス,330,6,4,,Body,"Nina, Momo"
+armour,Mage's Robes,まどうしのローブ,610,9,3,,Body,"Nina, Momo"
+armour,Cuirass,キュイラス,620,12,6,,Body,"Ryu, Garr, Teepo, Rei, Momo"
+armour,Breastplate,ブレストアーマー,1000,16,4,,Body,"Ryu, Garr, Teepo, Rei, Momo, Peco"
+armour,Chain Cap,くさりかたびら,1100,19,5,,Body,"Ryu, Garr, Teepo, Rei, Momo"
+armour,Scale Mail,スケイルアーマー,1450,21,6,,Body,"Ryu, Garr, Teepo, Rei, Momo"
+armour,Crepe Cape,クレイプケープ,1300,19,2,,Body,"Nina, Momo, Peco"
+armour,AsbestosArmr,ラメラーアーマー,1600,18,6,,Body,"Ryu, Garr, Teepo, Rei, Momo"
+armour,MithrilArmor,ミスリルアーマー,2100,26,6,,Body,"Ryu, Garr, Teepo, Rei"
+armour,Lgt.Clothing,はやてのふく,2700,16,1,,Body,"Ryu, Nina, Garr, Teepo, Rei, Momo"
+armour,Magma Armor,マグマのよろい,4500,38,8,,Body,"Ryu, Garr, Teepo, Rei"
+armour,Silver Mail,シルバーメイル,3900,32,6,,Body,"Ryu, Garr, Teepo, Rei, Momo"
+armour,Robe of Wind,風のころも,4500,41,0,,Body,Nina
+armour,Amber BPlate,こはくのむねあて,6100,45,4,,Body,Everyone
+armour,PhantomDress,ファントムドレス,6300,45,3,,Body,"Nina, Momo"
+armour,BlizzardMail,ブリザードメイル,6800,51,8,,Body,"Ryu, Garr, Teepo, Rei"
+armour,LacquerArmor,しっこくのよろい,8000,57,8,,Body,"Ryu, Garr, Teepo, Rei"
+armour,Sage's Frock,賢者のガウン,9300,53,3,,Body,"Nina, Momo"
+armour,DamascusMail,ダマスカスメイル,11000,58,6,,Body,"Ryu, Garr, Teepo, Rei"
+armour,Holy Robe,ホーリーローブ,16000,62,3,,Body,"Nina, Momo"
+armour,Burglar Garb,闇しょうぞく,19500,64,0,,Body,Rei
+armour,Royal Armor,はおうのよろい,18000,72,8,,Body,"Ryu, Garr, Teepo, Rei"
+armour,Force Armor,フォースアーマー,22000,65,6,,Body,"Ryu, Nina, Garr, Teepo, Rei, Momo"
+armour,Gideon'sGarb,ギデオンスーツ,25000,82,12,,Body,Garr
+armour,Diana'sDress,ディアナのドレス,28000,72,4,,Body,"Nina, Momo"
+armour,Dragon Armor,ドラゴンアーマー,42000,73,6,,Body,"Ryu, Teepo"
+armour,Life Armor,命のよろい,48000,80,8,,Body,"Ryu, Garr, Teepo, Rei"
+armour,Mist Armor,ミストアーマー,65000,75,4,,Body,"Ryu, Garr, Teepo, Rei, Momo"
+armour,Bandana,バンダナ,30,1,0,,Helmet,Everyone
+armour,Hairband,ヘアバンド,80,2,0,,Helmet,"Nina, Momo"
+armour,Brass Helm,はちがね,120,3,1,,Helmet,"Ryu, Garr, Teepo, Rei, Momo"
+armour,Iron Helm,アイアンヘルム,380,6,2,,Helmet,"Ryu, Garr, Teepo, Rei, Momo"
+armour,Knight'sHelm,きしのかぶと,720,8,2,,Helmet,"Ryu, Garr, Teepo, Rei"
+armour,Glass Domino,ガラスのドミノ,450,6,1,,Helmet,Everyone
+armour,Mithril Helm,ミスリルヘルム,1100,12,1,,Helmet,"Ryu, Garr, Teepo, Rei, Momo"
+armour,Laurel,よつばのかんむり,1800,15,0,,Helmet,"Nina, Momo, Peco"
+armour,Gold Hairpin,金のかんざし,2200,14,0,,Helmet,"Nina, Momo"
+armour,PlatinumHelm,はくぎんのかぶと,2800,18,1,,Helmet,"Ryu, Garr, Teepo, Rei"
+armour,UV Glasses,ノクトゴーグル,3600,18,1,,Helmet,Everyone
+armour,Tiger's Cap,タイガーキャップ,5300,17,1,,Helmet,Everyone
+armour,Sun Mask,たいようのかめん,7200,22,1,,Helmet,"Ryu, Garr, Teepo, Rei"
+armour,Lacquer Helm,しっこくのかぶと,5500,21,2,,Helmet,"Ryu, Garr, Teepo, Rei"
+armour,Silver Tiara,ぎんのテイアラ,12500,23,1,,Helmet,"Nina, Momo"
+armour,Divine Helm,ディバインヘルム,16000,26,2,,Helmet,"Ryu, Garr, Teepo, Rei"
+armour,Dragon Helm,ドラゴンヘルム,18000,30,2,,Helmet,"Ryu, Teepo"
+armour,Bracers,リストバンド,30,1,0,,Shield,Everyone
+armour,Cloth Shield,皮の盾,150,3,1,,Shield,"Ryu, Garr, Teepo, Rei, Peco"
+armour,Gauntlet,ガントレット,400,5,1,,Shield,Everyone
+armour,BronzeShield,せいどうの盾,610,8,2,,Shield,"Ryu, Garr, Teepo, Rei, Peco"
+armour,Buckler,バックラー,1100,12,2,,Shield,Everyone
+armour,MithrlShield,ミスリルシールド,1600,17,3,,Shield,"Ryu, Garr, Teepo, Rei, Peco"
+armour,SteelGntlets,はがねの小手,3000,21,1,,Shield,Everyone
+armour,Flame Shield,フレイムシールド,4300,25,3,,Shield,"Ryu, Garr, Teepo, Rei, Peco"
+armour,Kite Shield,カイトシールド,4700,28,3,,Shield,"Ryu, Garr, Teepo, Peco"
+armour,Ice Shield,ひょうがの盾,5800,28,3,,Shield,"Ryu, Garr, Teepo, Rei, Peco"
+armour,SpikedGntlts,やいばの小手,6800,28,1,,Shield,Everyone
+armour,LaquerShield,しっこくの盾,6500,33,3,,Shield,"Ryu, Garr, Teepo, Peco"
+armour,Protectors,守りの小手,11000,16,1,,Shield,Everyone
+armour,GiantShield,きょじんの盾,15000,45,5,,Shield,Garr
+armour,Mind Shield,封魔の盾,18000,34,3,,Shield,"Ryu, Garr, Teepo, Rei, Momo"
+armour,DragonShield,ドラゴンシールド,32000,42,3,,Shield,"Ryu, Teepo"
+armour,Aries Gloves,ぶしんの小手,25000,44,2,,Shield,Everyone
+armour,ManlyClothes,おとこふく,1000,10,3,,Body,"Ryu, Garr, Teepo, Rei"
+accessory,Titan Belt,勇気のベルト,3000,,0,,Accessory,Everyone
+accessory,High Boots,皮のブーツ,3000,,0,,Accessory,Everyone
+accessory,Speed Boots,いだてんのたび,3000,,0,,Accessory,Everyone
+accessory,Wisdom Ring,ちえのわ,3000,,0,,Accessory,Everyone
+accessory,Lion's Belt,ガッツベルト,3000,,0,,Accessory,Everyone
+accessory,Dream Ring,夢のイヤリング,1000,,0,,Accessory,Everyone
+accessory,Midas Stone,オトシだま,3000,,10,,Accessory,Everyone
+accessory,Balance Ring,まどわずのゆびわ,1000,,0,,Accessory,Everyone
+accessory,Bat Amulet,せんりがん,1000,,0,,Accessory,Everyone
+accessory,Ring of Ice,ひょうがのゆびわ,5000,,0,,Accessory,Everyone
+accessory,Ring of Fire,ぐれんのゆびわ,5000,,0,,Accessory,Everyone
+accessory,Thunder Ring,雷のゆびわ,5000,,0,,Accessory,Everyone
+accessory,Talisman,おまもり,500,,0,,Accessory,Everyone
+accessory,Diamond Ring,ダイアのうでわ,3000,,0,,Accessory,Everyone
+accessory,Life Sandals,けんこうサンダル,500,,0,,Accessory,Everyone
+accessory,Light Bangle,ひかりのうでわ,3000,,0,,Accessory,Everyone
+accessory,Barrier Ring,バリアリング,3000,,0,,Accessory,Everyone
+accessory,Hawk's Ring,ホークリング,4000,,0,,Accessory,Everyone
+accessory,Artemis' Cap,ジゲンハット,4000,,0,,Accessory,Everyone
+accessory,Bell Collar,すずのくびわ,10000,,0,,Accessory,Everyone
+accessory,Holy Mantle,聖なるスカーフ,10000,,0,,Accessory,Everyone
+accessory,Cupid's Lyre,あいのうでわ,15000,,0,,Accessory,Everyone
+accessory,Ivory Charm,命のうでわ,50000,,0,,Accessory,Everyone
+accessory,Soul Gem,せいれい石,3000,,0,,Accessory,Everyone
+accessory,Shaman'sRing,シャーマンリング,25000,,0,,Accessory,Everyone
+accessory,Spirit Ring,スピリットリング,50000,,0,,Accessory,Everyone
+accessory,Coupons,マーチャントパス,1000,,0,,Accessory,Everyone
+accessory,Worm,ワーム,20,,0,,,
+accessory,Spirit,スプリット,50,,0,,,
+accessory,Caro,キャロ,200,,0,,,
+accessory,Heavy Caro,ヘビーキャロ,500,,0,,,
+accessory,Toad,かえる,20,,0,,,
+accessory,Baby Frog,かえるくん,50,,0,,,
+accessory,Frog,かえるさん,200,,0,,,
+accessory,Fat Frog,かえるさま,500,,0,,,
+accessory,Old Popper,こわれたポッパー,20,,0,,,
+accessory,Popper,ポッパー,50,,0,,,
+accessory,Top,トップ,200,,0,,,
+accessory,Dogwalker,ドッグウォーカー,500,,0,,,
+accessory,Sinker,シンカー,20,,0,,,
+accessory,Float,フロート,50,,0,,,
+accessory,Hanger,サスペンド,200,,0,,,
+accessory,Deep Diver,ディープダイブ,500,,0,,,
+accessory,Coin,コイン,500,,0,,,
+accessory,Ding Frog,とのさまがえる,10000,,0,,,
+accessory,Wooden Rod,きのさお,40,,0,,,
+accessory,Bamboo Rod,たけざお,300,,0,,,
+accessory,Deluxe Rod,さおデラックス,800,,0,,,
+accessory,Angling Rod,とびまるのさお,2000,,0,,,
+accessory,Spanner,たくみのさお,4000,,0,,,
+accessory,Master's Rod,きわめのさお,20000,,0,,,

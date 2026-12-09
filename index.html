@@ -1,0 +1,67 @@
+---
+layout: landing
+nav_exclude: true
+title: Breath of Fire III on Windows, Linux and Android
+image: /assets/images/bridge.jpg
+---
+<nav aria-label="Main">
+  <a class="name" href="{{ '/' | relative_url }}">bof3x</a>
+  <a href="{{ '/install/' | relative_url }}">Install</a>
+  <a href="{{ '/android/' | relative_url }}">Android</a>
+  <a href="{{ '/wiki/' | relative_url }}">Wiki</a>
+  <a href="{{ site.port_repo }}">GitHub</a>
+</nav>
+<main>
+  <div class="hero"><img src="{{ '/assets/images/bridge.jpg' | relative_url }}" width="1600" height="900" alt="Ryu, Nina and Peco on a rope bridge above the sea, in widescreen"></div>
+  <div class="pitch">
+    <h1>Breath of Fire&nbsp;III, rebuilt for the computer you have now</h1>
+    <div>
+      <p>bof3x is a renovation of the 2001 PC port. It runs in true widescreen, fixes the port's bugs, and plays from your own PC, PlayStation or PSP copy.</p>
+      <div class="actions">
+        <a class="button" href="{{ '/install/' | relative_url }}">Install bof3x</a>
+        <a class="button quiet" href="https://www.youtube.com/playlist?list=PLRBLYnUHFNoM">Watch the Let's Play</a>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <h2>Where it runs</h2>
+    <table class="systems">
+      <tr><th scope="row">Windows</th><td>In beta. Players have finished the whole game on it.</td><td><a href="{{ '/install/#windows' | relative_url }}">Windows setup</a></td></tr>
+      <tr><th scope="row">Linux</th><td>New. It needs a Vulkan 1.3 driver. Only the first scenes have been played by a person.</td><td><a href="{{ '/install/#linux' | relative_url }}">Linux setup</a></td></tr>
+      <tr><th scope="row">Android</th><td>Experimental. For handhelds with physical controls. There are no touch controls.</td><td><a href="{{ '/android/' | relative_url }}">Android setup</a></td></tr>
+    </table>
+  </section>
+
+  <section class="own">
+    <div>
+      <h2>You bring the game</h2>
+      <p>The download has no game files. The launcher reads your copy and builds the install on your computer. It does not change your files. One of these is enough:</p>
+      <ul>
+        <li>The 2001 Chinese PC port</li>
+        <li>A PlayStation disc image: US, Japanese, European, French or German</li>
+        <li>A PSP disc image: Japanese or European</li>
+      </ul>
+      <p>Add more than one, and you can select the language, the music and the version changes from each.</p>
+    </div>
+    <figure>
+      <img src="{{ '/assets/images/german.jpg' | relative_url }}" width="960" height="719" loading="lazy" alt="A scene of the game with German text">
+      <figcaption>The game in German, from a German disc.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>The wiki</h2>
+    <p>What each item costs, who sells it, and the stats of each enemy, with names in English and Japanese. The lists contain spoilers.</p>
+    <ul class="wiki">
+      <li><a href="{{ '/wiki/characters/' | relative_url }}">Characters and masters</a><span>The party, the masters and the dragon genes</span></li>
+      <li><a href="{{ '/wiki/items/' | relative_url }}">Items</a><span>Prices, stats, and who can equip what</span></li>
+      <li><a href="{{ '/wiki/shops/' | relative_url }}">Shops and inns</a><span>What each shop sells, and where</span></li>
+      <li><a href="{{ '/wiki/abilities/' | relative_url }}">Abilities</a><span>Spells and skills</span></li>
+      <li><a href="{{ '/wiki/places/' | relative_url }}">Places</a><span>All 200 areas by number</span></li>
+      <li><a href="{{ '/wiki/enemies/' | relative_url }}">Enemies</a><span>Stats, and the areas that hold each enemy</span></li>
+      <li><a href="{{ '/wiki/music/' | relative_url }}">Music</a><span>Songs matched to the soundtrack box</span></li>
+      <li><a href="{{ '/technical/' | relative_url }}">Technical reference</a><span>The PC port's files, for modders</span></li>
+    </ul>
+  </section>
+</main>

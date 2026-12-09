@@ -1,0 +1,201 @@
+area,name,japanese
+0,McNeil Village (spring),マクニールむら S
+1,Dauna Mine - outside entrance,ダウナこうざん
+2,Dauna Mine - Moss Dragon,さいくつげんば
+3,Cedar Woods - pond (spring),シーダのもり S
+4,Dauna Mine - minecart,ダウナのこうどう
+5,Cedar Woods - treehouse (spring),レイのかくれが S
+6,Cedar Woods (spring),にしのはやし S
+7,McNeil Village (fall),マクニールむら A
+8,Cedar Woods - pond (fall),シーダのもり A
+9,Cedar Woods (fall),にしのはやし A
+10,Cedar Woods - treehouse (fall),レイのかくれが A
+11,Cedar Woods - burning treehouse,かくれがのかじ
+12,"Cedar Woods - treehouse (spring, second map)",かくれがのやけあと
+13,Farm (spring),ぼくそうち S
+14,Farm (fall),ぼくそうち A
+15,McNeil Manor (spring),マクニルていまえ S
+16,World map - Yraall Region (spring),ぜんたいマップ1 S
+17,Farm - outside the manor (fall),マクニルていまえ A
+18,Yraall Road (spring),ウールかいどう S
+19,Yraall Road (fall),ウールかいどう A
+20,Battlefield - Yraall Region / Middle Sea,エンカウンタ016
+21,Syn City,やみいち
+22,Mt. Glaus - cave,グラウスのどうくつ
+23,Mt. Glaus,グラウスさんふもと
+24,Dauna Mine,パピー・ゴースト
+25,,ダウナてつどう
+26,McNeil Manor - gardens,マクニールてい にわ
+27,McNeil Manor,マクニールていない
+28,McNeil Manor - rooftop,マクニールてい やね
+29,Battlefield - Yraall Region (fall),エンカウンタ033
+30,Fishing spot,つりば みずうみ
+31,Dauna Mine - elevator,エレベーター
+32,Dauna Mine - Worker fight (not seen in play),パピー・ゴースト 5
+33,World map - Yraall Region (fall),ぜんたいマップ1 A
+34,,さいくつげんば 5
+35,Ogre Road,うらかいどう
+36,,ざっかや
+37,Wyndia,ウィンじょうかまち
+38,Castle Wyndia - outside,ウィンじょう まえ
+39,Castle Wyndia - throne room,ウィンじょうない
+40,Tower - inside,モモのとう 1F
+41,Wyndia - jail,ウィンじょう B1
+42,Tower,モモのとう まえ
+43,Checkpoint,せきしょ
+44,Tower - upper floor,モモのとう 2F
+45,World map - Central Wyndia,マップ2 へいげん
+46,Checkpoint,とうげのせきしょ
+47,Castle Wyndia - wall,ウィンじろ がいへき
+48,Tower - top,モモのとう 3F
+49,Research Plant,じっけんのうじょう
+50,Genmel - Contest of Champions,コロシアム
+51,Mt. Myrneg,モーランジやま
+52,Dump site,はいきぶつしょりじょ
+53,,キャンプ シナリオ
+54,Tower Rocket,ロケット ついらく
+55,Yggdrasil,だいけんじゅ
+56,Wyndia - tomb exit,ウィンディアちかぼち
+57,Rhapala,こうわんとしゴモラ
+58,Junk Town,ジャンクむら
+59,,ウィンディア すみ
+60,Bridge,つりばし
+61,Magus's Grove,けんじゅ きりかぶ
+62,House near Maekyss Gorge,メーカースふきん
+63,Battlefield - Central Wyndia,エンカウンタ045
+64,Battlefield - Eastern Wyndia,エンカウンタ065
+65,World map - Eastern Wyndia,マップ3 さんみゃく
+66,,キャンプ もり
+67,Maekyss Gorge,メーカースけいこく
+68,Coffee Shop,ちゃや
+69,Eygnock Road,エッグノックかいどう
+70,Mt. Levett - inside,リベットさん
+71,Boumou Mountain - far side,ボウモウやま
+72,Battlefield - Rhapala Region,エンカウンタ087
+73,Battlefield - Urkan Region,エンカウンタ088
+74,Urkan Tapa,ウルカン・タパ
+75,Steel Beach,きかいがはま
+76,Lighthouse - outside,さきもりのとうだい
+77,Lighthouse,とうだい ないぶ
+78,,アリーナ1
+79,"Contest of Champions - arena (Claw, Patrio)",アリーナ2
+80,Contest of Champions - arena (Garr),アリーナ3
+81,Contest of Champions - arena (Emitai),アリーナ4
+82,Angel Tower - entrance,いせき1
+83,Angel Tower - block room,いせき2
+84,Angel Tower - inside,いせき3
+85,Angel Tower - below the pit (Garr fight),いせき4
+86,Container ship,せんすいかん
+87,World map - Rhapala Region,マップ4 はんとう
+88,World map - Urkan Region,マップ5 わんがん
+89,,つりば うみ
+90,Camp,キャンプ そうげん
+91,Meryleep's pond,もり
+92,Beyd's fights,ゴモラのよる
+93,,ボウモウさんろく
+94,Rhapala - docks,とうだいふなつきば
+95,Yraall Region - field spot (spring),グラウスまえのもりS
+96,Yraall Region - field spot (fall),グラウスまえのもりA
+97,Mt. Zublo - cave entrance,しんでん がいぶ
+98,Deis's temple,しんでん ないぶ
+99,Boumou Mountain,やまごや
+100,Relay Point B,みさきのこや
+101,,こじま
+102,"Mt. Zublo - cave, first part",しれんのどうくつ1
+103,"Mt. Zublo - cave, second part",しれんのどうくつ2
+104,Race the tides,タイムアタック
+105,Tidal Caves - outside,なみのかいろう 1
+106,Tidal Caves - inside,なみのかいろう 2
+107,Tidal Caves - inner part,なみのかいろう 3
+108,Dauna Mine - minecart (chapter 8),ダウナはいこう 1
+109,Dauna Mine - tunnels (chapter 8),ダウナはいこう 2
+110,Battlefield - Dauna Hills,エンカウンタ115
+111,Relay Point A - Upper Decks,てっとう UPPER
+112,Relay Point A - Lower Decks,てっとう LOWER
+113,,はま
+114,,とってい
+115,World map - Dauna Hills,マップ6 ダウナ
+116,,ダウナのやまごや
+117,"Research Plant - underground, first part",バイオプラント1
+118,"Research Plant - underground, second part",バイオプラント2
+119,"Research Plant - underground, last part (HugeSlug, Shroom)",バイオプラント3
+120,Cliff,どうくつじゅうきょ
+121,World map - Middle Sea,マップ7 ミッドシー
+122,,けんじゅ A045
+123,,けんじゅ A151
+124,Battlefield - Lost Shore,エンカウンタ こうや
+125,Battlefield - Desert,エンカウンタ さばく
+126,Black Ship - at Kombinat,コンテナ せつがん
+127,,ジャンクダンジョン
+128,Dock,ポンポンせん ドック
+129,,つりば かわ
+130,Parch,ぎょそん
+131,,ポンポンせん
+132,,ふね へいそう
+133,Black Ship - entry,ふね せつげん
+134,Black Ship - Ammonite fight,コンテナせん
+135,"Black Ship - inside, first part",コンテナせんないぶ1
+136,"Black Ship - inside, second part",コンテナせんないぶ2
+137,"Black Ship - inside, third part",コンテナせんないぶ3
+138,Factory - outside,パイプダンジョン 1
+139,"Factory - inside, first part",パイプダンジョン 2
+140,"Factory - inside, second part",パイプダンジョン 3
+141,Ryu's dream 1,セラピ ひょうそう
+142,Ryu's dream 2,セラピ しんそう
+143,Dragnier,ドラグニール
+144,Dragnier,ドラグニール ちか
+145,Colony,しゅうらく コロニー
+146,Container Yard,コンテナヤード
+147,Caer Xhan,めがみのまち
+148,Caer Xhan - elevator,シャトルステーション
+149,,きどうエレベーター
+150,Oasis,オアシス
+151,World map - Lost Shore,マップ8 こうや
+152,World map - Desert,マップ9 さばく
+153,,キャンプ こうや
+154,,キャンプ さばく
+155,Kombinat,コンビナート
+156,,がいかい
+157,"Station Myria - sample rooms, hall",カプセル チャンバー
+158,Station Myria - sample room (Sample 1),カプセル A・B
+159,Station Myria - sample room (Sample 2),カプセル C・D
+160,Station Myria - sample room (Sample 3),カプセル E・F
+161,Station Myria - sample room (Sample 4),カプセル G・H
+162,"Station Myria - sample room (Samples 5, 6)",カプセル I・J
+163,Station Myria - sample room (Sample 7),カプセル K・L
+164,Station Myria - sample room (Sample 8),カプセル M・N
+165,Station Myria - sample room (Sample 9),カプセル O・P
+166,Station Myria - sample room (Samples 10..12),カプセル Q・R
+167,Station Myria - outside,OーBARD 1
+168,Station Myria,OーBARD 2
+169,"Station Myria - laboratory, first part",OーBARD 3
+170,"Station Myria - laboratory, second part",OーBARD 4
+171,Station Myria - garden,OーBARD 5
+172,Teepo's garden,OーBARD 6
+173,Station Myria - library,OーBARD 7
+174,,OーBARD 8
+175,Faerie Village,きょうどうたいきほん
+176,Faerie Village,きょうどうたいAー1
+177,Faerie Village,きょうどうたいAー2
+178,Faerie Village,きょうどうたいAー3
+179,Faerie Village,きょうどうたいAー4
+180,Faerie Village,きょうどうたいAー5
+181,Faerie Village,きょうどうたいAー6
+182,Faerie Village,きょうどうたいAー7
+183,Faerie Village,きょうどうたいAー8
+184,Faerie Village,きょうどうたいAー9
+185,Faerie Village,きょうどうたいAーA
+186,,セントラルターミナル
+187,,ポンポンせんキャンプ
+188,"Black Ship - inside (Bolt, BoltArch)",コンテナせんないぶ2
+189,Desert of Death,むげんのさばく
+190,,みかいたくち
+191,Desert camp,みかいたくち
+192,,みかいたくち
+193,,みかいたくち
+194,,みかいたくち
+195,Mt. Zublo,しんでん がいぶ 5
+196,Manmo's sand hill,みかいたくち
+197,Station Myria - Chimera fight,みかいたくち
+198,Myria's chamber,みかいたくち
+199,Ending - desert scene,みかいたくち
