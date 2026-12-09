@@ -4,7 +4,7 @@ title: bof3x
 tagline: Breath of Fire III on modern computers and handhelds
 description: >-
   bof3x runs Breath of Fire III on Windows, Linux and Android from your own copy
-  of the game. Download, setup help, and a wiki of the game's names and data.
+  of the game. Download, setup help, and a wiki of its features, the PC port's files and modding.
 lang: en
 
 remote_theme: just-the-docs/just-the-docs@v0.12.0
@@ -31,7 +31,9 @@ callouts:
 nav_external_links:
   - title: bof3x on GitHub
     url: https://github.com/kerokline/BreathOfFire3PCPort
-  - title: PlayStation data wiki
+  - title: Fandom Wiki
+    url: https://bof.fandom.com/wiki/Breath_of_Fire_III
+  - title: BOF3 Decomp Wiki
     url: https://raulcorreia7.github.io/bof3-wiki/
 
-exclude: [README.md, tools, Gemfile, Gemfile.lock, vendor]
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

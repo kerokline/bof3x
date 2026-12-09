@@ -1,33 +1,27 @@
 ---
-title: Game wiki
+title: Wiki
 nav_order: 3
 has_toc: false
 permalink: /wiki/
 ---
 
-# Game wiki
+# Wiki
 
-Facts about *Breath of Fire III*: names in English and Japanese, prices, stats and shops. These pages contain spoilers.
+This wiki covers bof3x and the files of the 2001 PC port. For the game itself and for the PlayStation version, use the two wikis below. They are not part of this project.
+
+## The game
+
+The [Fandom Wiki](https://bof.fandom.com/wiki/Breath_of_Fire_III) has the game information: characters, items, places and a bestiary. It contains spoilers.
+
+## The PlayStation version's engine and files
+
+The [BOF3 Decomp Wiki](https://raulcorreia7.github.io/bof3-wiki/) by raulcorreia7 documents the US disc in depth: the engine, the EMI files, and how to edit the game.
+
+## bof3x and the PC port
 
 | Page | What is in it |
 |---|---|
-| [Characters and masters]({{ site.baseurl }}{% link wiki/characters.md %}) | The party, masters, dragon genes, formations |
-| [Items]({{ site.baseurl }}{% link wiki/items.md %}) | Prices, stats, and who can equip what |
-| [Shops and inns]({{ site.baseurl }}{% link wiki/shops.md %}) | What each shop sells, and the price of a night |
-| [Abilities]({{ site.baseurl }}{% link wiki/abilities.md %}) | Spells and skills |
-| [Places]({{ site.baseurl }}{% link wiki/places.md %}) | All 200 areas, by number |
-| [Enemies]({{ site.baseurl }}{% link wiki/enemies.md %}) | Stats, and the areas that hold each enemy |
-| [Fish]({{ site.baseurl }}{% link wiki/fish.md %}) | The fish you can catch |
-| [Music]({{ site.baseurl }}{% link wiki/music.md %}) | Songs and their soundtrack titles |
-
-## Where the facts come from
-
-The English names are the US PlayStation release's, and the Japanese names are the Japanese PlayStation release's. Both are written as the game stores them. The US game has room for only 12 letters in an item name and 8 in an enemy name, so some are cut short: `Weretigr`, `Lgt.Clothing`.
-
-The numbers are read from the game's own data, not copied from a guide. The PSP version can be different.
-
-## Add to the wiki
-
-Each page has its source on [GitHub]({{ site.github.repository_url }}). The tables are in the `_data` folder as CSV files. Correct a row or add a page there, then open a pull request.
-
-Add facts, in your own words: what a shop sells, what an item does, where an enemy is. Do not add the game's dialogue or item descriptions, its art or music, or text from other wikis and guides.
+| [Features]({{ site.baseurl }}{% link features.md %}) | What bof3x adds to the game, and the default keys |
+| [Mods for bof3x]({{ site.baseurl }}{% link technical/mods.md %}) | Add a romhack or a mod, or make one |
+| [DAT files]({{ site.baseurl }}{% link technical/dat-files.md %}) | The PC port's data container |
+| [PC port technical reference]({{ site.baseurl }}{% link technical/index.md %}) | All the pages for modders and tool makers |

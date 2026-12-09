@@ -1,7 +1,7 @@
 ---
 title: "Game data for modders (PC port)"
-parent: Technical reference
-nav_order: 3
+parent: PC port technical reference
+nav_order: 4
 permalink: /technical/game-data/
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "EMI files and the PC port"
-parent: Technical reference
-nav_order: 1
+parent: PC port technical reference
+nav_order: 3
 permalink: /technical/emi-files/
 ---
 

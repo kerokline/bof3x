@@ -1,7 +1,7 @@
 ---
 title: "Modding the PC port"
-parent: Technical reference
-nav_order: 4
+parent: PC port technical reference
+nav_order: 6
 permalink: /technical/modding/
 ---
 
@@ -37,6 +37,8 @@ The rules a data mod, or a tool that makes one, must keep on the 2001 PC port. T
 **Sound and music.** PC sound banks hold WAV samples, not VAB/VAG, and the music is MP3 in `BGM/`. The PlayStation's sound-bank rules apply only to building PC banks from a disc.
 
 ## In this project
+
+To add or make a mod for bof3x, see [Mods for bof3x]({{ site.baseurl }}{% link technical/mods.md %}). This section is how it works inside.
 
 This project loads data in layers: the base `DAT/` file, then any layer over it, chunk by chunk. A mod ships only the chunks it changes, as a layer, and never rewrites a base file. It also carries no game data: a layer built from a disc is built on the player's machine from the player's own disc. See [`mods.md`](https://github.com/kerokline/BreathOfFire3PCPort/blob/main/docs/mods.md) and [`asset-loading-path.md`](https://github.com/kerokline/BreathOfFire3PCPort/blob/main/docs/asset-loading-path.md).
 

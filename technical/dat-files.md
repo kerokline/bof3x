@@ -1,6 +1,6 @@
 ---
 title: "DAT files (the PC port)"
-parent: Technical reference
+parent: PC port technical reference
 nav_order: 2
 permalink: /technical/dat-files/
 ---

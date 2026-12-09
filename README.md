@@ -6,26 +6,28 @@ The landing page and wiki of [bof3x](https://github.com/kerokline/BreathOfFire3P
 |---|---|
 | `index.html`, `assets/landing.css` | The landing page |
 | `install.md`, `android.md` | Player help |
-| `wiki/` | The game wiki |
-| `_data/*.csv` | The wiki's tables. Edit a row here, not in the page |
-| `technical/` | The PC port's files, for modders |
-| `tools/build_data.py` | Writes `_data/` from the project's name lists and your own copy of the game. It overwrites edits made by hand |
+| `features.md` | What bof3x adds to the game |
+| `wiki/index.md` | The start page of the wiki, with links to the other wikis |
+| `technical/` | Mods, and the PC port's files |
+| `_data/places.csv` | The table of area numbers |
 
-A new wiki page is a Markdown file in `wiki/` that starts with:
+A new page is a Markdown file in `technical/` that starts with:
 
 ```yaml
 ---
 title: The page's name
-parent: Game wiki
-permalink: /wiki/the-page/
+parent: PC port technical reference
+permalink: /technical/the-page/
 ---
 ```
 
 ## What goes here
 
-Facts about the game, in our own words: names, prices, stats, what a shop sells and where.
+Our own documentation: the PC port's DAT files, the features of bof3x, and modding.
 
-Not the game's own work: no dialogue, item descriptions, ripped art, music or other game files, and no sets of screenshots that stand in for them (a picture of each shop's menu, for example). No text copied from other wikis or guides.
+For lists of items, enemies, places and so on, link to the [Fandom Wiki](https://bof.fandom.com/wiki/Breath_of_Fire_III). For the PlayStation version's engine and EMI files, link to the [BOF3 Decomp Wiki](https://raulcorreia7.github.io/bof3-wiki/).
+
+Do not add the game's dialogue, item descriptions, ripped art, music or other game files, or text copied from other wikis.
 
 ## Build it on your computer (optional)
 

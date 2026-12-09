@@ -14,9 +14,9 @@ image: /assets/images/bridge.jpg
 <main>
   <div class="hero"><img src="{{ '/assets/images/bridge.jpg' | relative_url }}" width="1600" height="900" alt="Ryu, Nina and Peco on a rope bridge above the sea, in widescreen"></div>
   <div class="pitch">
-    <h1>Breath of Fire&nbsp;III, rebuilt for the computer you have now</h1>
+    <h1>Breath of Fire&nbsp;III</h1>
     <div>
-      <p>bof3x is a renovation of the 2001 PC port. It runs in true widescreen, fixes the port's bugs, and plays from your own PC, PlayStation or PSP copy.</p>
+      <p>bof3x is a renovation of the 2001 PC port. It runs in true widescreen, fixes the port's bugs, and builds from your copy.</p>
       <div class="actions">
         <a class="button" href="{{ '/install/' | relative_url }}">Install bof3x</a>
         <a class="button quiet" href="https://www.youtube.com/playlist?list=PLRBLYnUHFNoM">Watch the Let's Play</a>
@@ -27,9 +27,9 @@ image: /assets/images/bridge.jpg
   <section>
     <h2>Where it runs</h2>
     <table class="systems">
-      <tr><th scope="row">Windows</th><td>In beta. Players have finished the whole game on it.</td><td><a href="{{ '/install/#windows' | relative_url }}">Windows setup</a></td></tr>
-      <tr><th scope="row">Linux</th><td>New. It needs a Vulkan 1.3 driver. Only the first scenes have been played by a person.</td><td><a href="{{ '/install/#linux' | relative_url }}">Linux setup</a></td></tr>
-      <tr><th scope="row">Android</th><td>Experimental. For handhelds with physical controls. There are no touch controls.</td><td><a href="{{ '/android/' | relative_url }}">Android setup</a></td></tr>
+      <tr><th scope="row">Windows</th><td></td><td><a href="{{ '/install/#windows' | relative_url }}">Windows setup</a></td></tr>
+      <tr><th scope="row">Linux</th><td>New - x64 or ARM64 versions</td><td><a href="{{ '/install/#linux' | relative_url }}">Linux setup</a></td></tr>
+      <tr><th scope="row">Android</th><td>New - For handhelds with physical controls, Android 10+</td><td><a href="{{ '/android/' | relative_url }}">Android setup</a></td></tr>
     </table>
   </section>
 
@@ -51,17 +51,13 @@ image: /assets/images/bridge.jpg
   </section>
 
   <section>
-    <h2>The wiki</h2>
-    <p>What each item costs, who sells it, and the stats of each enemy, with names in English and Japanese. The lists contain spoilers.</p>
+    <h2>Small Wiki</h2>
+    <p>My attempt to consolidate the various wikis and resources out there. My documentation on the DAT files, the decomp project's documentation on the engine and EMI files, and more (links external where available)</p>
     <ul class="wiki">
-      <li><a href="{{ '/wiki/characters/' | relative_url }}">Characters and masters</a><span>The party, the masters and the dragon genes</span></li>
-      <li><a href="{{ '/wiki/items/' | relative_url }}">Items</a><span>Prices, stats, and who can equip what</span></li>
-      <li><a href="{{ '/wiki/shops/' | relative_url }}">Shops and inns</a><span>What each shop sells, and where</span></li>
-      <li><a href="{{ '/wiki/abilities/' | relative_url }}">Abilities</a><span>Spells and skills</span></li>
-      <li><a href="{{ '/wiki/places/' | relative_url }}">Places</a><span>All 200 areas by number</span></li>
-      <li><a href="{{ '/wiki/enemies/' | relative_url }}">Enemies</a><span>Stats, and the areas that hold each enemy</span></li>
-      <li><a href="{{ '/wiki/music/' | relative_url }}">Music</a><span>Songs matched to the soundtrack box</span></li>
-      <li><a href="{{ '/technical/' | relative_url }}">Technical reference</a><span>The PC port's files, for modders</span></li>
+      <li><a href="https://bof.fandom.com/wiki/Breath_of_Fire_III">Fandom Wiki</a><span>Excellent resource for game information</span></li>
+      <li><a href="https://raulcorreia7.github.io/bof3-wiki/">BOF3 Decomp Wiki</a><span>Exhaustive documentation on the psx game's technical aspects</span></li>
+      <li><a href="{{ '/features/' | relative_url }}">bof3x Features</a><span>What bof3x adds, and the default keys</span></li>
+      <li><a href="{{ '/technical/' | relative_url }}">PC Port Technical Reference</a><span>My documentation on the PC port's files, and info for modders</span></li>
     </ul>
   </section>
 </main>
